@@ -30,7 +30,7 @@ app.use(
       process.env.FRONTEND_URL,
       "http://localhost:3000",
       "http://localhost:4173",
-      "https://smartpossystem.vercel.app",
+      "https://smart-pos-bd.vercel.app/",
       "https://pos.vibelock.bd",
       "file://",
     ],
